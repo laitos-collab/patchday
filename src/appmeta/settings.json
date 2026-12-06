@@ -1,0 +1,35 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "steamid": {
+      "type": "string",
+      "label": "SteamID64 (17 digits; empty: demo)",
+      "default": "",
+      "max_length": 20
+    },
+    "apikey": {
+      "type": "string",
+      "label": "Steam Web API key (steamcommunity.com/dev/apikey)",
+      "default": "",
+      "max_length": 40
+    },
+    "speed": {
+      "type": "enum",
+      "label": "Reading speed",
+      "default": "slow",
+      "options": [
+        { "value": "slow", "label": "Slow" },
+        { "value": "normal", "label": "Normal" },
+        { "value": "fast", "label": "Fast" }
+      ]
+    },
+    "games": {
+      "type": "integer",
+      "label": "Games to follow (most recently played)",
+      "default": 8,
+      "min": 3,
+      "max": 12
+    }
+  }
+}

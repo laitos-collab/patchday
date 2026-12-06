@@ -1,0 +1,13 @@
+{
+  "category": "dev-monitoring",
+  "short_description": "The latest patch notes of the Steam games you play, with a NEW! badge on what came out since your last look.",
+  "description": "Patch Day watches the games you play on Steam and shows each one's latest update or news on the BUSY Bar: the game, how long ago, and the title scrolling at an easy reading pace. What came out since you last opened the app gets a NEW! badge and comes first. The back display lists the games and their latest news.\n\n- **Turn the wheel** to go from game to game.\n- **Start** stays on a game, or goes on turning.\n- **Press the wheel** to refresh.\n\nWith your SteamID64 and a Steam Web API key in the settings, it follows your most recently played games. Without them it runs a demo on popular games, with their real news. An Internet connection is needed. Note: the key is stored in the app's settings on your BUSY Bar.",
+  "changelog": "First release: latest Steam news of your games, NEW! badges since your last look, and a demo without a key.",
+  "screenshots": [
+    "screenshots/front-1.png",
+    "screenshots/front-2.png"
+  ],
+  "back_screenshots": [
+    "screenshots/back-6.png"
+  ]
+}
